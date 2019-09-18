@@ -1,3 +1,3 @@
 Welcome to the kwTools.SitemapGenerator wiki!
 
-* [Generating test data]
+* [[Generating test data]]
